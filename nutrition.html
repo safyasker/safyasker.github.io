@@ -1,135 +1,96 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>أنظمة الأكل · Be Fit with SAFY ASKER</title><meta name="description" content="برامج تمرين وأنظمة أكل للسيدات مع Safy Asker"><link rel="icon" href="logo.png">
-<meta property="og:title" content="أنظمة الأكل · Be Fit with SAFY ASKER"><meta property="og:description" content="برامج تمرين وأنظمة أكل للسيدات مع Safy Asker"><meta property="og:image" content="logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meal plans · SAFY ASKER</title><link rel="icon" href="logo.png"><meta name="theme-color" content="#0F1115"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:'Poppins','Cairo',system-ui,sans-serif;color:#0F1B2D;background:#fff;line-height:1.6}
-a{color:inherit;text-decoration:none} img{max-width:100%;display:block}
-.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #eee}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
-.nav img{height:46px;width:auto}
-.nav .links{display:flex;gap:18px;font-size:14.5px;font-weight:700}
-.nav .links a{color:#3E4A5C} .nav .links a:hover{color:#B4506D}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;font-weight:800;font-size:15px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-pink{background:#D47A93;color:#fff;box-shadow:0 10px 24px -10px #D47A93}
-.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
-.btn-line{border:1.5px solid #D47A93;color:#B4506D}
-.hero{background:#0F1B2D;color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:20px;padding-top:56px;padding-bottom:56px}
-.outline{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(46px,9vw,112px);line-height:.95;letter-spacing:2px;color:transparent;-webkit-text-stroke:1.6px rgba(255,255,255,.85);text-transform:uppercase}
-.grad{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(26px,4.6vw,52px);line-height:1.05;text-transform:uppercase;background:linear-gradient(90deg,#F7C3D2,#D47A93,#B4506D);-webkit-background-clip:text;background-clip:text;color:transparent;margin:10px 0 14px}
-.hero p{font-size:clamp(15px,2.2vw,18px);color:#C9D2E0;max-width:520px;margin:0 0 26px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero .art{justify-self:center;width:min(420px,100%);aspect-ratio:1;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px #000}
-.hero .logo{height:64px;width:auto;margin-bottom:18px}
-.strip{background:#000;color:#fff}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-top:44px;padding-bottom:44px;text-align:center}
-.strip svg{width:46px;height:46px;stroke:#D47A93;fill:none;stroke-width:1.6;margin:0 auto 10px}
-.strip h3{margin:0 0 4px;font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
-.strip p{margin:0;font-size:14px;color:#B9C1CE}
-section{padding:70px 0}
-.kicker{text-align:center;font-size:13px;font-weight:800;letter-spacing:3px;color:#7A8597;text-transform:uppercase}
-.h2{text-align:center;font-size:clamp(26px,4.4vw,40px);font-weight:900;margin:6px 0 10px;line-height:1.25}
-.h2 b{color:#D47A93}
-.lead{text-align:center;color:#55617A;max-width:640px;margin:0 auto 34px;font-size:16px}
-.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-.svc{background:#152C4D;color:#fff;padding:38px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;border-left:1px solid rgba(255,255,255,.08)}
-.svc:nth-child(2n){background:#0F1B2D}
-.svc svg{width:44px;height:44px;stroke:#fff;fill:none;stroke-width:1.6}
-.svc h3{margin:0;font-size:20px;font-weight:900}
-.svc p{margin:0;font-size:14px;color:#C9D2E0;min-height:44px}
-.svc .more{margin-top:6px;border:1.5px solid #D47A93;color:#F7C3D2;border-radius:10px;padding:6px 16px;font-size:14px;font-weight:800}
-.level{background:#FCF8F9}
-.level.alt{background:#fff}
-.lvl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
-.lvl-head .en{font-family:'Poppins';font-weight:800;font-size:clamp(34px,7vw,72px);line-height:.9;color:transparent;-webkit-text-stroke:1.4px #152C4D;text-transform:uppercase}
-.lvl-head h2{margin:6px 0 0;font-size:clamp(24px,4vw,34px);font-weight:900}
-.lvl-head p{margin:0;max-width:440px;color:#55617A}
-.progs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.prog{background:#fff;border:1px solid #EEDFE5;border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 18px 40px -32px #152C4D}
-.prog .tag{font-family:'Poppins';font-size:12px;font-weight:800;letter-spacing:2px;color:#B4506D}
-.prog h3{margin:0;font-size:21px;font-weight:900}
-.sched{display:flex;flex-wrap:wrap;gap:6px}
-.sched span{font-size:12.5px;font-weight:700;background:#FBEFF3;border-radius:999px;padding:3px 11px}
-.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
-.day{background:#152C4D;color:#fff;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:2px}
-.day:hover{background:#B4506D}
-.day b{font-family:'Poppins';font-size:14px;letter-spacing:.5px} .day span{font-size:13px;opacity:.85}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
-.feature .pic{border-radius:26px;overflow:hidden;background:#FBEFF3;aspect-ratio:6/5}
-.feature h2{font-size:clamp(26px,4vw,38px);font-weight:900;margin:6px 0 12px;line-height:1.25}
-.feature ul{padding:0 20px 0 0;margin:0 0 22px;color:#3E4A5C}
-.dark{background:#0F1B2D;color:#fff}
-.dark .kicker{color:#9AA7BC} .dark .lead{color:#C9D2E0} .dark .feature ul{color:#D5DCE7}
-.cta-band{background:linear-gradient(120deg,#B4506D,#D47A93);color:#fff;text-align:center}
-.cta-band h2{font-family:'Poppins','Cairo';font-weight:900;font-size:clamp(26px,5vw,46px);margin:0 0 8px;text-transform:uppercase}
-.cta-band p{margin:0 0 22px;font-size:17px}
-.cta-band .btn{background:#fff;color:#B4506D}
-footer{background:#000;color:#9AA7BC;font-size:13.5px}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;padding-top:26px;padding-bottom:26px}
-footer img{height:44px;width:auto}
-.pagehead{background:#0F1B2D;color:#fff;padding:42px 0 34px;overflow:hidden}
-.pagehead .outline{font-size:clamp(40px,10vw,104px)}
-.pagehead h1{margin:8px 0 10px;font-size:clamp(26px,5vw,42px);font-weight:900;line-height:1.2}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chips span{font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 12px}
-.chips span.p{background:#D47A93;border-color:#D47A93}
-.back{display:inline-block;color:#F7C3D2;font-weight:700;font-size:14px;margin-bottom:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.card{background:#fff;border:1px solid #EEDFE5;border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:8px;position:relative;box-shadow:0 18px 40px -34px #152C4D}
-.card img{width:100%;height:auto;aspect-ratio:6/5;border-radius:16px;background:#FBEFF3}
-.num{position:absolute;top:22px;right:24px;font-family:'Poppins';font-size:24px;font-weight:800;color:#D47A93}
-.en{font-family:'Poppins';font-size:17px;font-weight:800;text-align:right} .ar{font-size:16px;font-weight:700;color:#3E5272;margin-top:-6px}
-.row{display:flex;gap:6px;flex-wrap:wrap}
-.chip{font-size:13px;font-weight:700;background:#FBEFF3;color:#B4506D;border-radius:999px;padding:2px 10px}
-.sets{font-size:13px;font-weight:800;background:#152C4D;color:#fff;border-radius:8px;padding:2px 10px}
-.rest{font-size:13px;font-weight:700;border:1px solid #EEDFE5;border-radius:8px;padding:1px 10px}
-.lab{font-size:13px;font-weight:800;color:#B4506D}
-.card ul{margin:0;padding:0 18px 0 0;font-size:14.5px;line-height:1.7;color:#2C3E5C}
-.note{background:#FBEFF3;border:1px solid #EEDFE5;border-radius:18px;padding:18px 20px;margin-bottom:22px;font-size:15px}
-.note.warn{background:#FFF6E8;border-color:#F3D9A9}
-.note b{display:block;margin-bottom:4px;font-size:16px}
-.note ul{margin:6px 0 0;padding:0 18px 0 0}
-.meals{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.meal{background:#fff;border:1px solid #EEDFE5;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -34px #152C4D}
-.meal .top{background:#152C4D;color:#fff;padding:18px 20px}
-.meal .top .tag{font-family:'Poppins';font-size:12px;letter-spacing:2px;color:#F7C3D2;font-weight:800}
-.meal .top h3{margin:2px 0 0;font-size:21px;font-weight:900}
-.meal .body{padding:6px 20px 18px}
-.mrow{border-bottom:1px dashed #EEDFE5;padding:12px 0} .mrow:last-child{border:0}
-.mrow h4{margin:0 0 4px;font-size:15px;color:#B4506D}
-.mrow ul{margin:0;padding:0 18px 0 0;font-size:14.5px;color:#2C3E5C}
-.swaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
-.swap{background:#FCF8F9;border:1px solid #EEDFE5;border-radius:18px;padding:16px 18px;font-size:14.5px}
-.swap h4{margin:0 0 6px;font-size:16px}
-.swap ul{margin:0;padding:0 18px 0 0}
-@media (max-width:860px){
- .hero .wrap{grid-template-columns:1fr;padding-top:34px;text-align:center}
- .hero p{margin-left:auto;margin-right:auto} .hero .cta{justify-content:center} .hero .logo{margin:0 auto 14px}
- .hero .art{width:min(320px,90%)}
- .strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
- .services{grid-template-columns:repeat(2,minmax(0,1fr))}
- .feature{grid-template-columns:1fr}
- .nav .links{display:none}
- section{padding:52px 0}
-}
+body{margin:0;background:#0F1115;color:#F2F3F5;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Plus Jakarta Sans','Inter',sans-serif;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.top{background:rgba(15,17,21,.9);backdrop-filter:blur(10px);position:sticky;top:0;z-index:10;border-bottom:1px solid #262A33}
+.top .wrap{height:64px;display:flex;align-items:center;justify-content:space-between}
+.top img{height:40px;width:auto;display:block}
+.top nav{display:flex;gap:4px}
+.top nav a{font-size:14px;font-weight:600;color:#9AA1AD;padding:7px 12px;border-radius:999px}
+.top nav a:hover{background:#181B21;color:#F2F3F5}
+.mr ul,.sw ul{color:#C9CED6}
+.intro{padding:40px 0 18px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6FA4FF}
+.intro h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:8px 0 10px}
+.intro p{color:#9AA1AD;margin:0;max-width:560px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.tabs a{background:#181B21;border:1px solid #262A33;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.tabs a:hover{border-color:#6FA4FF;color:#6FA4FF}
+.level{padding:34px 0 8px}
+.lh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.lh h2{font-size:clamp(24px,4.4vw,32px)}
+.lh p{margin:4px 0 0;color:#9AA1AD;max-width:520px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.pc{background:#181B21;border:1px solid #262A33;border-radius:20px;padding:20px}
+.pc .h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pc h3{font-size:19px}
+.badge{font-size:12.5px;font-weight:700;color:#6FA4FF;background:#1A2742;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:16px 0 4px}
+.week div{text-align:center;border-radius:10px;padding:6px 2px;background:#111318;font-size:11px;color:#9AA1AD}
+.week div b{display:block;font-size:11.5px;color:#F2F3F5;font-weight:700;min-height:16px}
+.week div.on{background:#2F6FE0;color:#D6E4FF} .week div.on b{color:#fff}
+.foot{font-size:12.5px;color:#9AA1AD;margin-top:6px}
+.dl{margin-top:14px;display:flex;flex-direction:column}
+.dl a{display:flex;align-items:center;justify-content:space-between;padding:13px 2px;border-top:1px solid #262A33}
+.dl a b{font-weight:650} .dl a span{color:#9AA1AD;font-size:14px}
+.dl a i{font-style:normal;color:#6FA4FF;font-weight:700;margin-left:8px}
+.dl a:hover b{color:#6FA4FF}
+.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;padding:34px 0 10px}
+.xc{background:#181B21;border:1px solid #262A33;border-radius:20px;padding:20px;display:flex;gap:16px;align-items:center}
+.xc video{width:120px;height:100px;border-radius:14px;object-fit:cover;flex:none;background:#15171B}
+.xc h3{font-size:18px;margin-bottom:4px} .xc p{margin:0;color:#9AA1AD;font-size:14px}
+.xc .go{display:inline-block;margin-top:8px;font-weight:700;color:#6FA4FF;font-size:14px}
+footer{padding:34px 0 40px;color:#9AA1AD;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #262A33;padding-top:20px}
+.dh{padding:28px 0 12px}
+.back{font-size:14px;font-weight:600;color:#9AA1AD} .back:hover{color:#6FA4FF}
+.dh h1{font-size:clamp(30px,6vw,44px);margin:10px 0 10px;line-height:1.1}
+.meta{display:flex;gap:8px;flex-wrap:wrap}
+.meta span{background:#181B21;border:1px solid #262A33;border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600}
+.box{background:#181B21;border:1px solid #262A33;border-radius:16px;padding:14px 16px;margin:18px 0 6px;font-size:14.5px;color:#C9CED6}
+.box b{color:#F2F3F5}
+.box.warn{background:#231C10;border-color:#4A3A1C}
+.box ul{margin:6px 0 0;padding-left:18px}
+.exs{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;padding:12px 0 10px}
+.ex{background:#181B21;border:1px solid #262A33;border-radius:20px;overflow:hidden}
+.ex .v{position:relative;background:#15171B}
+.ex video{width:100%;aspect-ratio:32/27;display:block;object-fit:cover}
+.ex .n{position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,.55);border-radius:999px;font-weight:800;font-size:13px;padding:4px 10px;color:#F2F3F5}
+.ex .b{padding:16px 18px 18px}
+.ex h3{font-size:18px}
+.ex .t{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:#6FA4FF;background:#1A2742;border-radius:999px;padding:3px 10px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.stats div{background:#111318;border-radius:12px;padding:8px 12px}
+.stats small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9AA1AD;font-weight:700}
+.stats b{font-size:15px}
+.ex ol{margin:0;padding-left:20px;color:#C9CED6;font-size:14.5px}
+.ex ol li{margin:2px 0}
+.ex .how{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9AA1AD;font-weight:700;margin-bottom:4px}
+.others{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0 0}
+.others a{background:#181B21;border:1px solid #262A33;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.others a.cur{background:#2F6FE0;color:#fff;border-color:#2F6FE0}
+.meals{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px;padding:12px 0}
+.meal{background:#181B21;border:1px solid #262A33;border-radius:20px;padding:20px}
+.meal h3{font-size:20px} .meal .kcal{color:#6FA4FF;font-weight:700;font-size:14px;margin:2px 0 8px}
+.mr{border-top:1px solid #262A33;padding:11px 0}
+.mr h4{margin:0 0 3px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#9AA1AD}
+.mr ul{margin:0;padding-left:18px;font-size:14.5px}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;padding:6px 0 10px}
+.sw div{background:#181B21;border:1px solid #262A33;border-radius:16px;padding:14px 16px;font-size:14.5px}
+.sw h4{margin:0 0 4px;font-size:15px} .sw ul{margin:0;padding-left:18px}
+@media(max-width:640px){.top nav a{padding:6px 8px;font-size:13px} .top img{height:34px} .xc video{width:96px;height:80px}}
 </style></head><body>
-<header class="nav"><div class="wrap"><a href="index.html"><img src="logo.png" alt="Be Fit with SAFY ASKER"></a>
-<nav class="links"><a href="index.html#beginner">المبتدئين</a><a href="index.html#advanced">المتقدمين</a><a href="diastasis.html">الانفصال العضلي</a><a href="nutrition.html">الأكل</a></nav>
-<a class="btn btn-pink" style="padding:9px 18px;font-size:14px" href="index.html#programs">البرامج</a></div></header>
-<div class="pagehead"><div class="wrap"><a class="back" href="index.html">→ الرئيسية</a>
-<div class="outline" dir="ltr">NUTRITION</div><h1>أنظمة الأكل</h1><div style="color:#C9D2E0;margin-bottom:12px;font-weight:700">أكل مصري سهل يتعمل في البيت، مع البرنامج اللي بتمشي عليه</div>
-<div class="chips"><span class="p">نظامين</span><span>5 وجبات في اليوم</span><span>بدائل لكل وجبة</span></div></div></div>
-<section style="background:#FCF8F9;padding-top:34px"><div class="wrap">
-<div class="note"><b>الكميات دي متوسطة</b>الكوتش بتظبطها على وزنك وطولك وهدفك. السعرات المكتوبة تقريبية.</div>
-<div class="meals"><div class="meal"><div class="top"><div class="tag" dir="ltr">FAT LOSS</div><h3>نظام التنشيف · حوالي 1400–1600 سعر</h3></div><div class="body"><div class="mrow"><h4>الفطار (اختاري واحد)</h4><ul><li>2 بيض مسلوق + 1 بياض + نص رغيف بلدي أسمر + خيار وطماطم</li><li>علبة زبادي يوناني + 3 معالق شوفان + كوباية فراولة</li><li>4 معالق فول بمعلقة صغيرة زيت زيتون + نص رغيف أسمر + سلطة</li></ul></div><div class="mrow"><h4>سناك 1</h4><ul><li>تفاحة أو برتقالة + 10 حبات لوز</li></ul></div><div class="mrow"><h4>الغدا (اختاري بروتين ونشوي)</h4><ul><li>150 جم صدور فراخ مشوية، أو 180 جم سمك مشوي، أو 150 جم لحمة حمرا قليلة الدهن</li><li>4 معالق رز (حوالي 100 جم مطبوخ) أو بطاطس مسلوقة متوسطة</li><li>طبق سلطة خضرا كبير + خضار سوتيه</li></ul></div><div class="mrow"><h4>سناك 2</h4><ul><li>علبة زبادي لايت أو كوباية لبن خالي الدسم + خيار</li></ul></div><div class="mrow"><h4>العشا (اختاري واحد)</h4><ul><li>علبة تونة مصفّاة من الزيت + سلطة كبيرة</li><li>150 جم جبنة قريش + خيار + نص رغيف أسمر</li><li>أومليت 2 بيض بالخضار</li></ul></div></div></div><div class="meal"><div class="top"><div class="tag" dir="ltr">TONE & BUILD</div><h3>نظام الشد وبناء العضل · حوالي 1900–2100 سعر</h3></div><div class="body"><div class="mrow"><h4>الفطار (اختاري واحد)</h4><ul><li>3 بيض + 1 بياض + رغيف بلدي أسمر + جبنة قريش + خضار</li><li>50 جم شوفان بلبن + موزة + معلقة زبدة فول سوداني</li></ul></div><div class="mrow"><h4>سناك 1</h4><ul><li>زبادي يوناني + فاكهة + 15 حبة لوز</li></ul></div><div class="mrow"><h4>الغدا</h4><ul><li>200 جم فراخ أو سمك أو لحمة قليلة الدهن</li><li>6–8 معالق رز (150–200 جم مطبوخ) أو مكرونة أو بطاطس</li><li>سلطة كبيرة + خضار</li></ul></div><div class="mrow"><h4>قبل التمرين بساعة</h4><ul><li>موزة + 2 توست أسمر بمعلقة عسل</li></ul></div><div class="mrow"><h4>العشا / بعد التمرين</h4><ul><li>علبة تونة أو 200 جم جبنة قريش + رغيف أسمر + سلطة</li><li>أو 3 بيض + خضار + نص رغيف</li></ul></div></div></div></div>
-<div class="swaps">
-<div class="swap"><h4>بدائل البروتين</h4><ul><li>150 جم فراخ = 180 جم سمك = علبة تونة</li><li>2 بيض = 100 جم جبنة قريش</li><li>علبة زبادي يوناني = كوباية لبن رايب</li></ul></div>
-<div class="swap"><h4>بدائل النشويات</h4><ul><li>4 معالق رز = 4 معالق مكرونة</li><li>= بطاطس متوسطة = نص رغيف بلدي</li><li>= 4 معالق شوفان</li></ul></div>
-<div class="swap"><h4>قواعد ثابتة</h4><ul><li>مياه 2.5–3 لتر في اليوم</li><li>بروتين في كل وجبة</li><li>قللي السكر والمقلي والعيش الأبيض</li><li>نوم 7–8 ساعات</li></ul></div>
-<div class="swap"><h4>لو بترضعي</h4><ul><li>ماتنزليش السعرات كتير، وزوّدي المياه.</li><li>استشيري دكتورك قبل أي نظام تنشيف.</li></ul></div>
-</div></div></section>
-<footer><div class="wrap"><img src="logo-white.png" alt="SAFY ASKER"><span>إحماء 10 دقايق قبل أي تمرين · أي ألم غير طبيعي وقّفي التمرين واسألي دكتور</span><span dir="ltr">© 2026 Be Fit with SAFY ASKER</span></div></footer>
-</body></html>
+<header class="top"><div class="wrap"><a href="index.html"><img src="logo.png" alt="Be Fit with SAFY ASKER"></a>
+<nav><a href="index.html#programs">Programs</a><a href="diastasis.html">Postpartum</a><a href="nutrition.html">Nutrition</a></nav></div></header>
+<main class="wrap"><div class="dh"><a class="back" href="index.html">← Home</a><div class="eyebrow" style="margin-top:16px">Nutrition</div><h1>Meal plans</h1>
+<div class="meta"><span>2 plans</span><span>5 meals a day</span><span>Easy Egyptian food</span></div></div>
+<div class="box">Portions are a starting point. Your coach adjusts them to your weight, height and goal. Calories are approximate.</div>
+<div class="meals"><div class="meal"><h3>Fat loss</h3><div class="kcal">≈ 1,400–1,600 kcal / day</div><div class="mr"><h4>Breakfast · pick one</h4><ul><li>2 boiled eggs + 1 egg white + ½ brown baladi bread + cucumber & tomato</li><li>Greek yogurt + 3 tbsp oats + a cup of strawberries</li><li>4 tbsp foul + 1 tsp olive oil + ½ brown bread + salad</li></ul></div><div class="mr"><h4>Snack</h4><ul><li>1 apple or orange + 10 almonds</li></ul></div><div class="mr"><h4>Lunch</h4><ul><li>150 g grilled chicken, or 180 g grilled fish, or 150 g lean beef</li><li>4 tbsp rice (about 100 g cooked) or 1 medium boiled potato</li><li>Big green salad + sautéed vegetables</li></ul></div><div class="mr"><h4>Snack</h4><ul><li>Light yogurt or a glass of skimmed milk + cucumber</li></ul></div><div class="mr"><h4>Dinner · pick one</h4><ul><li>1 can tuna (drained) + big salad</li><li>150 g cottage cheese + cucumber + ½ brown bread</li><li>2-egg vegetable omelette</li></ul></div></div><div class="meal"><h3>Tone & build</h3><div class="kcal">≈ 1,900–2,100 kcal / day</div><div class="mr"><h4>Breakfast · pick one</h4><ul><li>3 eggs + 1 egg white + 1 brown baladi bread + cottage cheese + vegetables</li><li>50 g oats with milk + 1 banana + 1 tbsp peanut butter</li></ul></div><div class="mr"><h4>Snack</h4><ul><li>Greek yogurt + fruit + 15 almonds</li></ul></div><div class="mr"><h4>Lunch</h4><ul><li>200 g chicken, fish or lean beef</li><li>6–8 tbsp rice (150–200 g cooked), pasta or potatoes</li><li>Big salad + vegetables</li></ul></div><div class="mr"><h4>Pre-workout</h4><ul><li>1 banana + 2 slices brown toast with 1 tsp honey</li></ul></div><div class="mr"><h4>Dinner / post-workout</h4><ul><li>1 can tuna or 200 g cottage cheese + brown bread + salad</li><li>or 3 eggs + vegetables + ½ bread</li></ul></div></div></div>
+<div class="sw"><div><h4>Protein swaps</h4><ul><li>150 g chicken = 180 g fish = 1 can tuna</li><li>2 eggs = 100 g cottage cheese</li><li>Greek yogurt = 1 cup laban</li></ul></div>
+<div><h4>Carb swaps</h4><ul><li>4 tbsp rice = 4 tbsp pasta</li><li>= 1 medium potato = ½ baladi bread</li><li>= 4 tbsp oats</li></ul></div>
+<div><h4>Daily basics</h4><ul><li>2.5–3 L water</li><li>Protein in every meal</li><li>Cut sugar, fried food and white bread</li><li>Sleep 7–8 hours</li></ul></div>
+<div><h4>Breastfeeding?</h4><ul><li>Don't cut calories hard, drink more water.</li><li>Check with your doctor before any fat-loss plan.</li></ul></div></div></main>
+<footer><div class="wrap"><span>Warm up for 10 minutes before every session.</span><span>Be Fit with SAFY ASKER</span></div></footer></body></html>
