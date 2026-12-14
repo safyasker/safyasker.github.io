@@ -130,7 +130,7 @@ function draw(cv, name, p, ang, strength) {
   if (!D.hv) { let a = [9, 9, 9], b = [-9, -9, -9]; const pts = []; D.f.forEach((f, i) => { f.slice(0, 17).forEach(q => pts.push(q)); pts.push([f[2][0], f[2][1] + .12, f[2][2]]); D.p[i].forEach(q => { if (q[0] != 'sph') pts.push(q[1], q[2]) }) });
     pts.forEach(q => { for (let k = 0; k < 3; k++) { a[k] = Math.min(a[k], q[k]); b[k] = Math.max(b[k], q[k]) } }); a[1] = Math.min(a[1], 0);
     D.c = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]; D.hv = (b[1] - a[1]) / 2 + .1; D.hh = Math.max(...pts.map(q => Math.hypot(q[0] - D.c[0], q[2] - D.c[2]))) + .1; c[0] = D.c[0]; c[1] = D.c[1]; c[2] = D.c[2] }
-  const tn = Math.tan(cam.fov * Math.PI / 360), dist = Math.max(D.hv / tn, D.hh / (tn * cam.aspect)) * 1.1, el = .2; scene.fog.near = dist + .6; scene.fog.far = dist + 3.2;
+  const tn = Math.tan(cam.fov * Math.PI / 360), dist = Math.max(Math.max(D.hv / tn, D.hh / (tn * cam.aspect)) * 1.02 + D.hh * .8, 3.3), el = .2; scene.fog.near = dist + .6; scene.fog.far = dist + 3.2;
   cam.position.set(c[0] + Math.sin(ang) * Math.cos(el) * dist, Math.max(c[1] + Math.sin(el) * dist, .25), c[2] + Math.cos(ang) * Math.cos(el) * dist); cam.lookAt(c[0], c[1], c[2]);
   ring.position.set(c[0], .003, c[2]); ring.scale.setScalar(Math.max(D.hh * 1.05, .75)); floor.position.set(c[0], 0, c[2]);
   const o = new THREE.Vector3(c[0], c[1], c[2]);
