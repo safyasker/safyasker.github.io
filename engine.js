@@ -114,7 +114,7 @@ function pose(name, p) {
   });
   return D;
 }
-const logo = new Image(); logo.src = new URL('./icon.png', import.meta.url).href;
+const logo = new Image(); logo.src = new URL('./logo.png', import.meta.url).href;
 let renderer = null, cam = new THREE.PerspectiveCamera(30, 1, .1, 30), RW = 0, RH = 0;
 function ensure(w, h) {
   if (!renderer) {
@@ -140,7 +140,7 @@ function draw(cv, name, p, ang, strength) {
   renderer.render(scene, cam); const g = cv.getContext('2d'); g.drawImage(renderer.domElement, 0, 0);
   const u = w / 100; g.save(); g.translate(w / 2, h / 2); g.rotate(-.42); g.globalAlpha = .1; g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = `800 ${u * 6.2}px Inter,Arial,sans-serif`;
   g.fillText('COACH SAFY ASKAR', 0, -h * .2); g.fillText('COACH SAFY ASKAR', 0, h * .24); g.restore();
-  if (logo.complete && logo.naturalWidth) { const s = u * 17, x = w - s - u * 2.5, y = u * 2.5; g.save(); g.globalAlpha = .9; g.beginPath(); g.arc(x + s / 2, y + s / 2, s / 2, 0, 7); g.clip(); g.fillStyle = '#fff'; g.fillRect(x, y, s, s); g.drawImage(logo, x, y, s, s); g.restore() }
+  if (logo.complete && logo.naturalWidth) { const s = u * 25, x = w - s - u * 2.5, y = u * 2.5, r = s * .2; g.save(); g.globalAlpha = .93; g.beginPath(); g.roundRect ? g.roundRect(x, y, s, s, r) : g.rect(x, y, s, s); g.clip(); g.fillStyle = '#fff'; g.fillRect(x, y, s, s); g.drawImage(logo, x, y, s, s); g.restore() }
 }
 const ease = t => t * t * (3 - 2 * t), T = 6.5;
 function phase(t) { const u = (t % T) / T; return u < .4 ? ease(u / .4) : u < .5 ? 1 : u < .85 ? 1 - ease((u - .5) / .35) : 0 }
