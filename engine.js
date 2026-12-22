@@ -160,6 +160,6 @@ let last = 0;
 function loop(now) {
   if (!window.SAFY_STOP) requestAnimationFrame(loop);
   const dt = Math.min((now - last) / 1000, .1); last = now;
-  for (const st of cards) { if (!st.vis || !st.cv.width) continue; if (!st.drag && now - st.idle > 1500) st.ang += dt * .28; const ph = phase(now / 1000 + st.t0); draw(st.cv, st.name, ph, st.ang, ph) }
+  for (const st of cards) { if (!st.vis || !st.cv.width) continue; if (!st.drag && now - st.idle > 1500) st.ang += dt * .28; const ph = phase(now / 1000 * (window.SAFY_SPEED || 1) + st.t0); draw(st.cv, st.name, ph, st.ang, ph) }
 }
 window.SafyDraw = draw; mount(); requestAnimationFrame(loop);
